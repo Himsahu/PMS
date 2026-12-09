@@ -1,13 +1,23 @@
-print ("Hello, World!!!!")
-print ("Himanshu", "Sahu")
-print ("a","b", "c", sep="-")
-print ("a\nb")
-print (10+4)
-print("10+4")
-print ('Hello World')
+print ("============================")
+print ("     EMPLOYEE ID CARD       ")
+print ("============================")
+print ("Name:       Lt Himanshu Sahu")
+print ("Department : ILMS")
+print ("Employee ID :   1097         ")
+print ("=============================")
+
+leave_balance = 30
+
+leave = int(input ("Number of days of leave : "))
+
+if leave > leave_balance:
+    print ("Leave asked is more than leave balance. Please check your leave balance.")
+
+else:  
+    print ("Pending leave balance : ", leave_balance-leave)
+
+leave_balance = leave_balance - leave
 
 
-x = input ("Enter the number:")
 
-print (100 + int(x))
-       
+
