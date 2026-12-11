@@ -85,6 +85,27 @@ for i in y:
 print (new)
 
 ###################################################################################
-rank = ("Lt", "Himanshu", "Sahu", [1,2,3])
-title, first_name, last_name = rank
-print(last_name)
+# rank = ("Lt", "Himanshu", "Sahu", [1,2,3])
+# title, first_name, last_name = rank
+# print(last_name)
+
+###################################################################################
+
+sailor = {"Name": "Himanshu", "Rank": "Lt", "Age": 27}
+
+for key in sailor:
+    print (key)
+
+for key, value in sailor.items():
+    print(f"{key}: {value}")
+
+###################################################################################
+
+name = "Himanshu sahu"
+name = name.lower()
+z ={}
+
+for i in name:
+    z[i] = z.get(i, 0) + 1
+
+print (z)
